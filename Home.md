@@ -13,3 +13,6 @@ The best Rails forums engine ever. https://thredded.org
 
 https://github.com/ivaldi/brimir
 Email helpdesk built using Ruby on Rails and Zurb Foundation http://getbrimir.com
+
+CMS wysiwyg editor
+https://scrivito.com/features/compared-with-other-rails-cms
