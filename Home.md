@@ -12,3 +12,4 @@ https://github.com/thredded/thredded
 The best Rails forums engine ever. https://thredded.org
 
 https://github.com/ivaldi/brimir
+Email helpdesk built using Ruby on Rails and Zurb Foundation http://getbrimir.com
