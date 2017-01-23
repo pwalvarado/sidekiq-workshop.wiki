@@ -9,6 +9,9 @@ Welcome to the sidekiq-workshop wiki!
 Bootstrap 3 modal vertical position center
 http://stackoverflow.com/questions/18422223/bootstrap-3-modal-vertical-position-center
 
+Wizard-ify Your Rails Controllers with Wicked
+https://www.youtube.com/watch?v=K1IEy4UJLjE
+
 Awsome engines/ideas to follow
 
 https://github.com/thredded/thredded
