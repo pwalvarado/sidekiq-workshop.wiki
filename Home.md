@@ -5,3 +5,10 @@ Welcome to the sidekiq-workshop wiki!
  - Add addition layers (instead of rails MVC)
  - Explore Trailblazer – A New Architecture For Rails [Review](http://culttt.com/2016/04/27/trailblazer-new-architecture-rails-review/). Follow/do [workshop](https://github.com/apotonick/gemgem-trbrb) with trailblazer, and [trb-cart](https://github.com/apotonick/trb-cart)
  - Some at [notification system issue](https://github.com/pwalvarado/sidekiq-workshop/issues/10), like using components/widgets, use services, concerns and presenters/decorators.
+
+Awsome engines/ideas to follow
+
+https://github.com/thredded/thredded
+The best Rails forums engine ever. https://thredded.org
+
+https://github.com/ivaldi/brimir
